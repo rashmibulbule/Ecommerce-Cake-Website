@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our Services – Blissful Bakes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --black:#181722;--white:#f0f0f0;--box-shadow:0 4px rgba(0,0,0,0.25);
+    }
+    *,*::before,*::after {
+      box-sizing:border-box;margin:0;padding:0;font-family:Quicksand,sans-serif;
+    }
+    body {
+      background:var(--white);color:var(--black);overflow-x:hidden;
+    }
+    a,button {
+      background:none;border:none;cursor:pointer;color:inherit;font:inherit;text-align:left;
+    }
+    .header, .footer {
+      padding:1.4rem 7%;background:var(--white);
+    }
+    .header {
+      display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;box-shadow:var(--box-shadow);
+    }
+    .navbar a {
+      margin-right:2rem;font-size:2rem;font-weight:bold;color:var(--black);
+    }
+    .icon i {
+      font-size:2rem;margin-right:2rem;color:var(--black);
+    }
+    .search {
+      position:absolute;top:100%;margin:1rem 7%;display:none;
+    }
+    .search.active {
+      display:block;
+    }
+    main {
+      padding:5rem 7%;max-width:80rem;margin:auto;
+    }
+    main h2 {
+      font-size:3rem;margin-bottom:2rem;
+    }
+  main p, main ul {
+      font-size:1.8rem;margin-bottom:1.5rem;
+    }
+    .back-home {
+      display:inline-block;margin-top:2rem;padding:.7rem 1.5rem;border:2px solid var(--black);border-radius:.7rem;font-size:1.6rem;transition:.2s;
+    }
+    .back-home:hover {
+      background:var(--black);color:var(--white);
+    }
+    .footer {
+      margin-top:4rem;background:#eee;
+    }
+    .footer .box-container {
+      display:flex;flex-wrap:wrap;gap:2rem;
+    }
+    .footer .box h3 {
+      font-size:2.2rem;margin-bottom:1rem;
+    }
+    .footer .box a {
+      display:block;font-size:1.6rem;padding:.5rem 0;
+    }
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logoContent">
+    <a href="index.html"><img src="images/logo.png" alt="Blissful Bakes" height="40"></a>
+    <h1 class="logoName">Blissful Bakes</h1>
+  </div>
+  <nav class="navbar">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#product">Products</a>
+    <a href="index.html#blogs">Blogs</a>
+    <a href="index.html#review">Review</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="icon">
+    <button id="search"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button id="menu-bar"><i class="fa-solid fa-bars"></i></button>
+  </div>
+  <div class="search" aria-hidden="true">
+    <input type="search" id="siteSearch" placeholder="search...">
+  </div>
+</header>
+
+<main>
+  <h2>Our Services</h2>
+  <ul>
+    <li>Custom cake designs for birthdays, weddings, anniversaries</li>
+    <li>Corporate and event catering</li>
+    <li>Online ordering and delivery across Belgaum</li>
+    <li>Consultations for cake theme & design</li>
+  </ul>
+  <a href="index.html#home" class="back-home">← Back to Home</a>
+</main>
+
+<footer class="footer">
+  <div class="box-container">
+    <div class="box">
+      <h3>Quick link</h3>
+      <a href="index.html#home"><i class="fas fa-arrow-right"></i> Home</a>
+      <a href="index.html#product"><i class="fas fa-arrow-right"></i> Products</a>
+      <a href="index.html#blogs"><i class="fas fa-arrow-right"></i> Blogs</a>
+      <a href="index.html#review"><i class="fas fa-arrow-right"></i> Review</a>
+      <a href="index.html#contact"><i class="fas fa-arrow-right"></i> Contact</a>
+    </div>
+    <div class="box">
+      <h3>Extra link</h3>
+      <a href="account.html"><i class="fas fa-arrow-right"></i> Account info</a>
+      <a href="orders.html"><i class="fas fa-arrow-right"></i> Order item</a>
+      <a href="privacy.html"><i class="fas fa-arrow-right"></i> Privacy policy</a>
+      <a href="payment.html"><i class="fas fa-arrow-right"></i> Payment method</a>
+      <a href="services.html"><i class="fas fa-arrow-right"></i> Our services</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('menu-bar').addEventListener('click', () => {
+    const nav = document.querySelector('.navbar');
+    const open = nav.classList.toggle('active');
+    nav.setAttribute('aria-hidden', !open);
+  });
+  document.getElementById('search').addEventListener('click', () => {
+    const sr = document.querySelector('.search');
+    const open = sr.classList.toggle('active');
+    sr.setAttribute('aria-hidden', !open);
+    document.getElementById('siteSearch').focus();
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', e => {
+      const t = document.querySelector(link.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+
+</body>
+</html>

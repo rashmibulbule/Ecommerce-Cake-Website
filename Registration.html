@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+  <title>Registration</title>
+</head>
+<body>
+  <form action="/RegistrationValidation" method="post">
+    <table align="center" border="3" bgcolor="teal">
+      <caption><font size="4" color="fuchsia">Registration Information</font></caption>
+
+      <tr>
+        <th>Name:</th>
+        <td><input type="text" name="name" required></td>
+      </tr>
+
+      <tr>
+        <th>Email:</th>
+        <td><input type="email" name="email" required></td>
+      </tr>
+
+      <tr>
+        <th>Password:</th>
+        <td><input type="password" name="psw" required></td>
+      </tr>
+
+      <tr>
+        <th>Confirm Password:</th>
+        <td><input type="password" name="cpass" required></td>
+      </tr>
+
+      <tr>
+        <th>Address:</th>
+        <td><textarea name="address" rows="3" cols="20" required></textarea></td>
+      </tr>
+
+      <tr>
+        <th>Gender:</th>
+        <td>
+          <input type="radio" name="gender" value="Male" required> Male
+          <input type="radio" name="gender" value="Female"> Female
+        </td>
+      </tr>
+
+      <tr>
+        <th>Hobbies:</th>
+        <td>
+          <input type="checkbox" name="hobbies" value="Swimming"> Swimming
+          <input type="checkbox" name="hobbies" value="Reading"> Reading
+          <input type="checkbox" name="hobbies" value="Cricket"> Cricket
+          <input type="checkbox" name="hobbies" value="Travelling"> Travelling
+        </td>
+      </tr>
+
+      <tr align="center">
+        <td colspan="2">
+          <input type="submit" value="Register">
+        </td>
+      </tr>
+    </table>
+  </form>
+</body>
+</html>

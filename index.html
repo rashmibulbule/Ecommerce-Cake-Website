@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ecommerce - Cake Website</title>
+
+        <!--swiper link-->
+        <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">     <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <div class="logoContent">
+                <a href="#" class="logo"><img src="images/logo.png"></a>
+                <h1 class="logoName">Blissful Bakes!!</h1>
+            </div>
+            <nav class="navbar">
+                <a href="#home">Home</a>
+                <a href="#product">Products</a>
+                <a href="#blogs">Blogs</a>
+                <a href="#review">Review</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="icon">
+                <i class="fa-solid fa-magnifying-glass" id="search"></i>
+                <i class="fa-solid fa-bars" id="menu-bar"></i>
+            </div>
+
+            <div class="search">
+                <input type="search" id="siteSearch" placeholder="search..." />
+
+            </div>
+        </header>
+        <!-- header section end here -->
+
+        <!--home section starts here-->
+        <section class="home" id="home">
+            <div class="homeContent">
+                <h2>Crafted Cakes for Life’s Best Moments</h2>
+                <p>Indulge in rich, fresh-baked cakes crafted to bring people together. 
+                    From classic favorites to unique, innovative flavors, we have the perfect treat for every occasion.
+                     Whether it’s a birthday, anniversary, or a simple moment of joy, our cakes are made with love, premium ingredients, 
+                     and attention to detail to make every celebration truly special.</p>
+                <div class="home-btn">
+                    <a href="#product"><button>See more!</button></a>
+                </div>
+            </div>
+        </section>
+
+        <!--home section ends here-->
+
+        <!--Product section starts here-->
+        <section class="product" id="product">
+            <div class="heading">
+                <h2> Our Exclusive Products</h2>
+            </div>
+            <div class="swiper product-row">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/c1.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Choco Strawberry Cake</h3>
+                            <p>Moist chocolate layers filled with chocolate cream. 
+                                Fresh strawberries on top. A classic favorite for berry lovers.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail( 'Choco Strawberry Cake','images/c1.png','Moist chocolate layers filled with chocolate cream. Fresh strawberries on top.',499)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/c2.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Rustic Berry Layer Cake</h3>
+                            <p>Light vanilla sponge with cream layers.
+                                 Finished with fresh mixed berries.
+                                  A rustic and refreshing delight.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail('Rustic Berry Layer Cake','images/c2.png','Light vanilla sponge with cream layers. Finished with fresh mixed berries.',549)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/c3.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Caramel Crunch Chocolate Cake</h3>
+                            <p>Rich chocolate layers with creamy caramel. 
+                                Topped with crisp chocolate shards. 
+                                A perfect mix of smooth and crunchy textures.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail('Caramel Crunch Chocolate Cake','images/c3.png','Rich chocolate layers with creamy caramel and crisp chocolate shards.',599)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/c4.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3> Dark Chocolate Ganache Cake</h3>
+                            <p>Dense dark chocolate cake with a glossy ganache finish. 
+                                Garnished with fresh berries and mint. 
+                                Elegant and indulgent for any event.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail('Dark Chocolate Ganache Cake','images/c4.png','Dense dark chocolate cake with a glossy ganache finish.',649)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <div class="swiper product-row">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/cake1.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Choco Fudge Slice</h3>
+                            <p>Decadent chocolate fudge cake with rich cream layers. 
+                                Moist and melt-in-your-mouth. 
+                                Perfect for serious chocolate lovers.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail('Choco Fudge Slice','images/cake1.png','Decadent chocolate fudge cake with rich cream layers.',299)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/cake2.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Velvet Choco Slice</h3>
+                            <p>Thin chocolate layers with smooth cream filling.
+                                Light, elegant, and satisfying.
+                                A timeless favorite for any occasion.</p>
+                            <div class="orderNow">
+                                <button onclick="goToDetail('Velvet Choco Slice','images/cake2.png','Thin chocolate layers with smooth cream filling.',319)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/cake3.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Choco Fruit Delight</h3>
+                            <p>Chocolate cake with creamy layers and fresh fruit topping.
+                                Sweet and fruity twist on a classic.
+                                Great for colorful celebrations.</p>
+                            <div class="orderNow">
+                               <button onclick="goToDetail('Choco Fruit Delight','images/cake3.png','Chocolate cake with creamy layers and fresh fruit topping.',349)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide box">
+                        <div class="img">
+                            <img src="images/cake4.png" alt>
+                        </div>
+                        <div class="product-content">
+                            <h3>Nut Crown</h3>
+                            <p>Golden bundt cake with creamy drizzle and crunchy toppings. 
+                                A bite of sweetness in every slice.
+                                Perfect for any occasion</p>
+                            <div class="orderNow">
+                               <button onclick="goToDetail('Nut Crown','images/cake4.png','Golden bundt cake with creamy drizzle and crunchy toppings.',279)">Order Now</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!--Product section ends here-->
+
+        <!--Blog section starts here-->
+        <section class="blogs" id="blogs">
+
+        <div class=" swiper blogs-row">
+            <div class="swiper-wrapper">
+                <div class=" swiper-slide box">
+                    <div class="img">
+                        <img src="images/blog-img1.png" alt="">
+                    </div>
+                    <div class="content">
+                        <h3>Whipped Vanilla Confetti Delight Cupcakes</h3>
+                        <p>Light, fluffy vanilla cupcakes topped with rich whipped buttercream and a joyful shower of colorful confetti sprinkles. 
+                            Each bite delivers a sweet, creamy taste that’s perfect for parties, special celebrations, or simply treating yourself. </p>
+                        <p>Crafted with the finest ingredients to bring smiles and delicious memories to any occasion.</p>
+                        <a href="blog-detail.html?id=confetti"><button>learn more</button></a>
+                    </div>
+                </div>
+                <div class=" swiper-slide box">
+                    <div class="img">
+                        <img src="images/blog-img2.png" alt="">
+                    </div>
+                    <div class="content">
+                        <h3>Autumn Orchard Caramel Cake</h3>
+                        <p>Inspired by the warmth and richness of fall, our Autumn Orchard Caramel Cake is a show-stopping centerpiece layered with tender vanilla sponge and finished with a light buttercream.
+                             A silky caramel glaze drips beautifully down the sides, while seasonal toppings like fresh blackberries, poached pear, toasted nuts, and rustic blooms add a natural, artisanal flair.</p>
+                        <p>Every slice captures the comforting flavors of an autumn harvest.</p>
+                        <a href="blog-detail.html?id=autumn"><button>learn more</button></a>
+                    </div>
+                </div>
+                <div class=" swiper-slide box">
+                    <div class="img">
+                        <img src="images/blog-img3.png" alt="">
+                    </div>
+                    <div class="content">
+                        <h3>Espresso Cream Delight</h3>
+                        <p>Awaken your senses with our Espresso Cream Delight — a sophisticated fusion of fluffy vanilla sponge, infused with smooth coffee essence and wrapped in a luscious espresso buttercream. 
+                            Each swirl of frosting is crowned with a roasted coffee bean, offering a perfect balance of sweetness and bold coffee flavor.</p>
+                        <p>Ideal for coffee lovers and elegant gatherings alike, this cake turns every bite into a cozy, indulgent moment.</p>
+                        <a href="blog-detail.html?id=espresso"><button>learn more</button></a>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+
+
+        </div>
+    </section>
+    <!--Blog section ends here-->
+
+    
+
+    <!-- newsletter section start here  -->
+
+<section class="newsletter">
+  <form id="newsletterForm">
+    <h3>subscribe for latest update</h3>
+    <input type="email" id="newsletterEmail" placeholder="enter your email" class="box" required />
+    <input type="button" id="subscribeBtn" value="subscribe" class="box2" />
+    <p id="subscribeMsg" style="display:none; margin-top:1rem; font-size:1.6rem;"></p>
+  </form>
+</section>
+
+    <!-- newsletter section ends here  -->
+
+
+
+    <!-- review section start here  -->
+    <section class="review" id="review">
+        <div class="heading">
+            <h2>client review</h2>
+        </div>
+
+
+        <div class=" swiper review-row">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide box">
+                    <div class="client-review">
+                        <p>Blissful Bakes exceeded my expectations! The cakes looked elegant and tasted even better.
+                             A perfect combination of quality and creativity.</p>
+                    </div>
+                    <div class="client-info">
+                        <div class="img">
+                            <img src="images/client1.jpg" alt="">
+                        </div>
+                        <div class="clientDetailed">
+                            <h3>Arjun Mehta</h3>
+                            <p>Event Organizer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="client-review">
+                        <p>I see a lot of cakes in weddings, but Blissful Bakes stands out. 
+                            Their cakes not only photograph beautifully but are always the guests’ favorite!</p>
+                    </div>
+                    <div class="client-info">
+                        <div class="img">
+                            <img src="images/client1.jpg" alt="">
+                        </div>
+                        <div class="clientDetailed">
+                            <h3>Marco Alvarez</h3>
+                            <p>Wedding Photographer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="client-review">
+                        <p>I’ve collaborated with many bakeries, but Blissful Bakes is in a league of its own.
+                             Every order is consistent, fresh, and crowd-pleasing. I must say one of the best!</p>
+                    </div>
+                    <div class="client-info">
+                        <div class="img">
+                            <img src="images/client1.jpg" alt="">
+                        </div>
+                        <div class="clientDetailed">
+                            <h3>Rohit Verma</h3>
+                            <p>Catering Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide box">
+                    <div class="client-review">
+                        <p>Blissful Bakes always delivers beyond expectations. 
+                            The cakes are not only stunning but bursting with rich, elegant flavors. A go-to for every special event!</p>
+                    </div>
+                    <div class="client-info">
+                        <div class="img">
+                            <img src="images/client1.jpg" alt="">
+                        </div>
+                        <div class="clientDetailed">
+                            <h3>Daniel Brooks</h3>
+                            <p>Pastry Chef</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+
+            </div>
+        </div>
+    </section>
+    <!-- review section ends here  -->
+
+
+    <!-- footer section start here  -->
+
+    <footer class="footer" id="contact">
+        <div class="box-container">
+            <div class="mainBox">
+                <div class="content">
+                    <a href="#"><img src="images/logo.png" alt=""></a>
+                    <h1 class="logoName"> Blissful Bakes!! </h1>
+                </div>
+
+                <p>Baking happiness into every bite — from handcrafted cakes to delightful desserts,
+                     we bring warmth, creativity, and flavor to your special moments.</p>
+
+            </div>
+           <div class="box">
+           <h3>Quick link</h3>
+           <a href="#home"><i class="fas fa-arrow-right"></i> Home</a>
+           <a href="#product"><i class="fas fa-arrow-right"></i> Products</a>
+           <a href="#blogs"><i class="fas fa-arrow-right"></i> Blogs</a>
+           <a href="#review"><i class="fas fa-arrow-right"></i> Review</a>
+           <a href="#contact"><i class="fas fa-arrow-right"></i> Contact</a>
+           </div>
+
+            <div class="box">
+            <h3>Extra link</h3>
+            <a href="account.html"><i class="fas fa-arrow-right"></i> Account info</a>
+            <a href="orders.html"><i class="fas fa-arrow-right"></i> Order item</a>
+            <a href="privacy.html"><i class="fas fa-arrow-right"></i> Privacy policy</a>
+            <a href="payment.html"><i class="fas fa-arrow-right"></i> Payment method</a>
+            <a href="services.html"><i class="fas fa-arrow-right"></i> Our services</a>
+            </div>
+
+            <div class="box">
+                <h3>Contact Info</h3>
+                <a href="#"> <i class="fas fa-phone"></i>+91 01234 56789</a>
+                <a href="#"> <i class="fas fa-envelope"></i>Blissfulbakes@gmail.com</a>
+
+            </div>
+
+        </div>
+        <div class="share">
+            <a href="#" class="fab fa-facebook-f"></a>
+            <a href="#" class="fab fa-twitter"></a>
+            <a href="#" class="fab fa-instagram"></a>
+            <a href="#" class="fab fa-linkedin"></a>
+            <a href="#" class="fab fa-pinterest"></a>
+        </div>
+        <div class="credit">
+            created by <span>Blissful Bakes!! Team </span> |all rights reserved ! 
+        </div>
+    </footer>
+
+
+
+
+
+        <!-- Swiper JS -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <script src="index.js"></script>
+
+
+       <script>
+       function goToDetail(title, img, desc, price)
+       {
+       const params = new URLSearchParams({ title, img, desc, price });
+       window.location.href = `order.html?${params.toString()}`;
+       }
+       </script>
+       
+
+    </body>
+</html>
